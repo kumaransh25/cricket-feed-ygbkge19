@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T21:06:18+02:00",
- "stale_after": "2026-11-30T09:00:00+02:00",
+ "generated_at": "2026-11-30T06:05:56+02:00",
+ "stale_after": "2026-11-30T09:05:56+02:00",
  "home": {
-  "line": "5 things need attention · Bin day tomorrow",
+  "line": "5 things need attention · Bin day today",
   "attention": 5,
   "today_events": 0,
   "open_orders": 0,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "25 days late",
+   "when_label": "26 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "11 days late",
+   "when_label": "12 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "2 days late",
+   "when_label": "3 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "week",
    "text": "Fibre for December",
    "when": "2026-12-01",
-   "when_label": "Due Tue 1 Dec",
+   "when_label": "Due tomorrow",
    "who": "kumaran",
    "feature": "Bills",
    "icon": "receipt"
@@ -55,7 +55,7 @@
    "group": "week",
    "text": "Pet insurance for December",
    "when": "2026-12-01",
-   "when_label": "Due Tue 1 Dec",
+   "when_label": "Due tomorrow",
    "who": "kumaran",
    "feature": "Bills",
    "icon": "receipt"
@@ -92,18 +92,18 @@
   }
  ],
  "today": {
-  "date": "2026-11-29",
-  "label": "Sunday 29 November",
+  "date": "2026-11-30",
+  "label": "Monday 30 November",
   "events": [],
   "notes": [
-   "Bin day tomorrow"
+   "Bin day today"
   ]
  },
  "coming_up": {
   "days": [
    {
-    "date": "2026-11-30",
-    "label": "Tomorrow",
+    "date": "2026-12-07",
+    "label": "Mon 7 Dec",
     "items": [
      {
       "title": "Bin day",
@@ -118,15 +118,15 @@
    {
     "title": "Crystal Springs Trip with Govenders",
     "date": "2026-12-14",
-    "label": "in 15 days",
-    "days": 15,
+    "label": "in 14 days",
+    "days": 14,
     "who": "both"
    },
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 25 days",
-    "days": 25,
+    "label": "in 24 days",
+    "days": 24,
     "who": "ravisha"
    }
   ],
@@ -331,19 +331,8 @@
  "staff": {
   "days": [
    {
-    "date": "2026-11-29",
-    "label": "Today",
-    "working": [
-     {
-      "name": "Luweh",
-      "note": "owed day"
-     }
-    ],
-    "away": []
-   },
-   {
     "date": "2026-11-30",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [
      {
       "name": "Lydia"
@@ -357,7 +346,7 @@
    },
    {
     "date": "2026-12-01",
-    "label": "Tue 1 Dec",
+    "label": "Tomorrow",
     "working": [],
     "away": []
    },
@@ -393,6 +382,12 @@
    {
     "date": "2026-12-05",
     "label": "Sat 5 Dec",
+    "working": [],
+    "away": []
+   },
+   {
+    "date": "2026-12-06",
+    "label": "Sun 6 Dec",
     "working": [],
     "away": []
    }
