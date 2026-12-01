@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T06:06:06+02:00",
- "stale_after": "2026-12-01T09:06:06+02:00",
+ "generated_at": "2026-12-01T07:06:12+02:00",
+ "stale_after": "2026-12-01T10:06:12+02:00",
  "home": {
-  "line": "5 things need attention",
-  "attention": 5,
+  "line": "3 things need attention",
+  "attention": 3,
   "today_events": 0,
   "open_orders": 0,
   "running_low": 3
@@ -39,26 +39,6 @@
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
-  },
-  {
-   "id": "bill-fibre-2026-12",
-   "group": "today",
-   "text": "Fibre for December",
-   "when": "2026-12-01",
-   "when_label": "Due today",
-   "who": "kumaran",
-   "feature": "Bills",
-   "icon": "receipt"
-  },
-  {
-   "id": "bill-pet-insurance-2026-12",
-   "group": "today",
-   "text": "Pet insurance for December",
-   "when": "2026-12-01",
-   "when_label": "Due today",
-   "who": "kumaran",
-   "feature": "Bills",
-   "icon": "receipt"
   },
   {
    "id": "bill-municipal-2026-12",
