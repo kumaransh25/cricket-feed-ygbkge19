@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T14:05:59+02:00",
- "stale_after": "2026-12-01T17:05:59+02:00",
+ "generated_at": "2026-12-01T16:06:20+02:00",
+ "stale_after": "2026-12-01T19:06:20+02:00",
  "home": {
   "line": "3 things need attention",
   "attention": 3,
@@ -59,16 +59,6 @@
    "who": "shared",
    "feature": "Staff",
    "icon": "users"
-  },
-  {
-   "id": "money-transfer-2026-12",
-   "group": "soon",
-   "text": "Transfer to Ravisha for December",
-   "when": "2026-12-28",
-   "when_label": "Due Mon 28 Dec",
-   "who": "kumaran",
-   "feature": "Money",
-   "icon": "wallet"
   }
  ],
  "today": {
