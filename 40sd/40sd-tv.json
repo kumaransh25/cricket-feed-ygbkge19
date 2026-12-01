@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated_at": "2026-11-30T21:05:03+02:00",
- "stale_after": "2026-12-01T09:00:00+02:00",
+ "generated_at": "2026-12-01T06:06:06+02:00",
+ "stale_after": "2026-12-01T09:06:06+02:00",
  "home": {
-  "line": "5 things need attention · Bin day today",
+  "line": "5 things need attention",
   "attention": 5,
   "today_events": 0,
   "open_orders": 0,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "26 days late",
+   "when_label": "27 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "12 days late",
+   "when_label": "13 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,27 +35,27 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "3 days late",
+   "when_label": "4 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
   },
   {
    "id": "bill-fibre-2026-12",
-   "group": "week",
+   "group": "today",
    "text": "Fibre for December",
    "when": "2026-12-01",
-   "when_label": "Due tomorrow",
+   "when_label": "Due today",
    "who": "kumaran",
    "feature": "Bills",
    "icon": "receipt"
   },
   {
    "id": "bill-pet-insurance-2026-12",
-   "group": "week",
+   "group": "today",
    "text": "Pet insurance for December",
    "when": "2026-12-01",
-   "when_label": "Due tomorrow",
+   "when_label": "Due today",
    "who": "kumaran",
    "feature": "Bills",
    "icon": "receipt"
@@ -92,12 +92,10 @@
   }
  ],
  "today": {
-  "date": "2026-11-30",
-  "label": "Monday 30 November",
+  "date": "2026-12-01",
+  "label": "Tuesday 1 December",
   "events": [],
-  "notes": [
-   "Bin day today"
-  ]
+  "notes": []
  },
  "coming_up": {
   "days": [
@@ -118,15 +116,15 @@
    {
     "title": "Crystal Springs Trip with Govenders",
     "date": "2026-12-14",
-    "label": "in 14 days",
-    "days": 14,
+    "label": "in 13 days",
+    "days": 13,
     "who": "both"
    },
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 24 days",
-    "days": 24,
+    "label": "in 23 days",
+    "days": 23,
     "who": "ravisha"
    }
   ],
@@ -141,16 +139,9 @@
   ]
  },
  "month": {
-  "from": "2026-11-01",
-  "to": "2026-12-31",
+  "from": "2026-12-01",
+  "to": "2027-01-31",
   "items": [
-   {
-    "title": "Shumba's birthday",
-    "type": "birthday",
-    "who": "both",
-    "start": "2026-11-16",
-    "sub": "turns 3"
-   },
    {
     "title": "Crystal Springs Trip with Govenders",
     "type": "trip",
@@ -185,6 +176,13 @@
     "who": "ravisha",
     "start": "2026-12-24",
     "end": "2027-01-06"
+   },
+   {
+    "title": "Kohulan's Birthday",
+    "type": "birthday",
+    "who": "both",
+    "start": "2027-01-27",
+    "sub": "turns 39"
    }
   ],
   "holidays": [
@@ -199,39 +197,43 @@
    {
     "date": "2026-12-26",
     "name": "Day of Goodwill"
+   },
+   {
+    "date": "2027-01-01",
+    "name": "New Year's Day"
    }
   ],
   "pay_days": [
    {
-    "date": "2026-11-25",
+    "date": "2026-12-24",
     "label": "Ravisha's pay day"
    },
    {
-    "date": "2026-11-25",
+    "date": "2026-12-24",
     "label": "Staff pay day (Lydia, Nozwelo)"
    },
    {
-    "date": "2026-11-27",
+    "date": "2026-12-28",
     "label": "Kumaran's pay day"
    },
    {
-    "date": "2026-11-27",
+    "date": "2026-12-28",
     "label": "Staff pay day (Luweh)"
    },
    {
-    "date": "2026-12-24",
+    "date": "2027-01-25",
     "label": "Ravisha's pay day"
    },
    {
-    "date": "2026-12-24",
+    "date": "2027-01-25",
     "label": "Staff pay day (Lydia, Nozwelo)"
    },
    {
-    "date": "2026-12-28",
+    "date": "2027-01-28",
     "label": "Kumaran's pay day"
    },
    {
-    "date": "2026-12-28",
+    "date": "2027-01-28",
     "label": "Staff pay day (Luweh)"
    }
   ],
@@ -331,28 +333,14 @@
  "staff": {
   "days": [
    {
-    "date": "2026-11-30",
-    "label": "Today",
-    "working": [
-     {
-      "name": "Lydia"
-     },
-     {
-      "name": "Nozwelo",
-      "note": "moved from Mon 23 Nov"
-     }
-    ],
-    "away": []
-   },
-   {
     "date": "2026-12-01",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [],
     "away": []
    },
    {
     "date": "2026-12-02",
-    "label": "Wed 2 Dec",
+    "label": "Tomorrow",
     "working": [
      {
       "name": "Lydia"
@@ -389,6 +377,19 @@
     "date": "2026-12-06",
     "label": "Sun 6 Dec",
     "working": [],
+    "away": []
+   },
+   {
+    "date": "2026-12-07",
+    "label": "Mon 7 Dec",
+    "working": [
+     {
+      "name": "Lydia"
+     },
+     {
+      "name": "Nozwelo"
+     }
+    ],
     "away": []
    }
   ]
