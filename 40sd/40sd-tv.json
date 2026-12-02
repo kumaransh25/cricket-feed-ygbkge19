@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generated_at": "2026-12-02T20:04:54+02:00",
- "stale_after": "2026-12-02T23:04:54+02:00",
+ "generated_at": "2026-12-02T21:05:59+02:00",
+ "stale_after": "2026-12-03T09:00:00+02:00",
  "home": {
-  "line": "3 things need attention",
-  "attention": 3,
+  "line": "4 things need attention",
+  "attention": 4,
   "today_events": 0,
   "open_orders": 0,
   "running_low": 1
@@ -37,6 +37,16 @@
    "when": "2026-11-27",
    "when_label": "5 days late",
    "who": "kumaran",
+   "feature": "Money",
+   "icon": "wallet"
+  },
+  {
+   "id": "money-over-groceries-2026-12",
+   "group": "today",
+   "text": "Groceries over budget for December",
+   "when": "2026-12-02",
+   "when_label": "Due today",
+   "who": "shared",
    "feature": "Money",
    "icon": "wallet"
   },
