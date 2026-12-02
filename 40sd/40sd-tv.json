@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T21:06:05+02:00",
- "stale_after": "2026-12-02T09:00:00+02:00",
+ "generated_at": "2026-12-02T06:05:43+02:00",
+ "stale_after": "2026-12-02T09:05:43+02:00",
  "home": {
   "line": "3 things need attention",
   "attention": 3,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "27 days late",
+   "when_label": "28 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "13 days late",
+   "when_label": "14 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "4 days late",
+   "when_label": "5 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -62,8 +62,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-01",
-  "label": "Tuesday 1 December",
+  "date": "2026-12-02",
+  "label": "Wednesday 2 December",
   "events": [],
   "notes": []
  },
@@ -86,15 +86,15 @@
    {
     "title": "Crystal Springs Trip with Govenders",
     "date": "2026-12-14",
-    "label": "in 13 days",
-    "days": 13,
+    "label": "in 12 days",
+    "days": 12,
     "who": "both"
    },
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 23 days",
-    "days": 23,
+    "label": "in 22 days",
+    "days": 22,
     "who": "ravisha"
    }
   ],
@@ -216,7 +216,7 @@
     "name": "Toilet paper",
     "group": "Toiletries and pharmacy",
     "shop": "Any shop",
-    "since_label": "since today",
+    "since_label": "since Tue 1 Dec",
     "marked_by": "Kumaran"
    }
   ],
@@ -289,14 +289,8 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-01",
-    "label": "Today",
-    "working": [],
-    "away": []
-   },
-   {
     "date": "2026-12-02",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [
      {
       "name": "Lydia"
@@ -309,7 +303,7 @@
    },
    {
     "date": "2026-12-03",
-    "label": "Thu 3 Dec",
+    "label": "Tomorrow",
     "working": [],
     "away": []
    },
@@ -346,6 +340,12 @@
       "name": "Nozwelo"
      }
     ],
+    "away": []
+   },
+   {
+    "date": "2026-12-08",
+    "label": "Tue 8 Dec",
+    "working": [],
     "away": []
    }
   ]
