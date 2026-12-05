@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-04T21:05:28+02:00",
- "stale_after": "2026-12-05T09:00:00+02:00",
+ "generated_at": "2026-12-05T06:05:36+02:00",
+ "stale_after": "2026-12-05T09:05:36+02:00",
  "home": {
   "line": "4 things need attention",
   "attention": 4,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "30 days late",
+   "when_label": "31 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "16 days late",
+   "when_label": "17 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "7 days late",
+   "when_label": "8 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Groceries over budget for December",
    "when": "2026-12-02",
-   "when_label": "2 days late",
+   "when_label": "3 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -69,11 +69,31 @@
    "who": "shared",
    "feature": "Staff",
    "icon": "users"
+  },
+  {
+   "id": "bill-fibre-2027-01",
+   "group": "soon",
+   "text": "Fibre for January",
+   "when": "2027-01-04",
+   "when_label": "Due Mon 4 Jan",
+   "who": "kumaran",
+   "feature": "Bills",
+   "icon": "receipt"
+  },
+  {
+   "id": "bill-pet-insurance-2027-01",
+   "group": "soon",
+   "text": "Pet insurance for January",
+   "when": "2027-01-04",
+   "when_label": "Due Mon 4 Jan",
+   "who": "kumaran",
+   "feature": "Bills",
+   "icon": "receipt"
   }
  ],
  "today": {
-  "date": "2026-12-04",
-  "label": "Friday 4 December",
+  "date": "2026-12-05",
+  "label": "Saturday 5 December",
   "events": [],
   "notes": []
  },
@@ -96,15 +116,15 @@
    {
     "title": "Crystal Springs Trip with Govenders",
     "date": "2026-12-14",
-    "label": "in 10 days",
-    "days": 10,
+    "label": "in 9 days",
+    "days": 9,
     "who": "both"
    },
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 20 days",
-    "days": 20,
+    "label": "in 19 days",
+    "days": 19,
     "who": "ravisha"
    }
   ],
@@ -299,24 +319,14 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-04",
-    "label": "Today",
-    "working": [
-     {
-      "name": "Lydia"
-     }
-    ],
-    "away": []
-   },
-   {
     "date": "2026-12-05",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [],
     "away": []
    },
    {
     "date": "2026-12-06",
-    "label": "Sun 6 Dec",
+    "label": "Tomorrow",
     "working": [],
     "away": []
    },
@@ -356,6 +366,16 @@
     "date": "2026-12-10",
     "label": "Thu 10 Dec",
     "working": [],
+    "away": []
+   },
+   {
+    "date": "2026-12-11",
+    "label": "Fri 11 Dec",
+    "working": [
+     {
+      "name": "Lydia"
+     }
+    ],
     "away": []
    }
   ]
