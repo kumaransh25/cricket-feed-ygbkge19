@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated_at": "2026-12-06T21:04:30+02:00",
- "stale_after": "2026-12-07T09:00:00+02:00",
+ "generated_at": "2026-12-07T06:05:34+02:00",
+ "stale_after": "2026-12-07T09:05:34+02:00",
  "home": {
-  "line": "4 things need attention · Bin day tomorrow",
+  "line": "4 things need attention · Bin day today",
   "attention": 4,
   "today_events": 0,
   "open_orders": 0,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "32 days late",
+   "when_label": "33 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "18 days late",
+   "when_label": "19 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "9 days late",
+   "when_label": "10 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Groceries over budget for December",
    "when": "2026-12-02",
-   "when_label": "4 days late",
+   "when_label": "5 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -92,19 +92,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-06",
-  "label": "Sunday 6 December",
+  "date": "2026-12-07",
+  "label": "Monday 7 December",
   "events": [],
   "notes": [
-   "Bin day tomorrow"
+   "Bin day today"
   ]
  },
  "coming_up": {
   "days": [
    {
-    "date": "2026-12-07",
-    "label": "Tomorrow",
+    "date": "2026-12-14",
+    "label": "Mon 14 Dec",
     "items": [
+     {
+      "title": "Crystal Springs Trip with Govenders",
+      "type": "trip",
+      "who": "both",
+      "time": null,
+      "sub": null
+     },
+     {
+      "title": "Kumarans December Leave",
+      "type": "leave",
+      "who": "kumaran",
+      "time": null,
+      "sub": null
+     },
+     {
+      "title": "Ravishas December Leave Part 1",
+      "type": "leave",
+      "who": "ravisha",
+      "time": null,
+      "sub": null
+     },
      {
       "title": "Bin day",
       "type": "bin",
@@ -118,15 +139,15 @@
    {
     "title": "Crystal Springs Trip with Govenders",
     "date": "2026-12-14",
-    "label": "in 8 days",
-    "days": 8,
+    "label": "in 7 days",
+    "days": 7,
     "who": "both"
    },
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 18 days",
-    "days": 18,
+    "label": "in 17 days",
+    "days": 17,
     "who": "ravisha"
    }
   ],
@@ -252,83 +273,13 @@
     "marked_by": "Kumaran"
    }
   ],
-  "specials": [
-   {
-    "item": "Black tea",
-    "shop": "Spar (Ferndale Village)",
-    "product": "Tagless Teabags 100 pk",
-    "price_label": "R39,99",
-    "was_label": null,
-    "where": "Not stated",
-    "until_label": "until Sun 6 Dec"
-   },
-   {
-    "item": "Black tea",
-    "shop": "Spar (Ferndale Village)",
-    "product": "Five Roses Ceylon Blend Tagless Tea Bags (102pk)",
-    "price_label": "R54,99",
-    "was_label": null,
-    "where": "Not stated",
-    "until_label": "until Sun 6 Dec"
-   },
-   {
-    "item": "Butter",
-    "shop": "Woolworths",
-    "product": "Salted Butter 500 g",
-    "price_label": "R70",
-    "was_label": null,
-    "where": "Not stated",
-    "until_label": "until Sun 6 Dec"
-   },
-   {
-    "item": "Milk",
-    "shop": "Spar (Ferndale Village)",
-    "product": "SPAR Long Life Full Cream Milk (6x1L)",
-    "price_label": "R89,99",
-    "was_label": null,
-    "where": "Not stated",
-    "until_label": "until Sun 6 Dec"
-   },
-   {
-    "item": "Milk",
-    "shop": "Woolworths",
-    "product": "Long Life Milk 6 x 1 L (full cream, low fat or fat free)",
-    "price_label": "R99,99",
-    "was_label": null,
-    "where": "Not stated",
-    "until_label": "until Sun 6 Dec"
-   },
-   {
-    "item": "Toilet paper",
-    "shop": "Woolworths",
-    "product": "2-Ply Toilet Paper 18-pack",
-    "price_label": "R110",
-    "was_label": null,
-    "where": "Not stated",
-    "until_label": "until Sun 6 Dec"
-   },
-   {
-    "item": "Toilet paper",
-    "shop": "Spar (Ferndale Village)",
-    "product": "2 Ply Toilet Rolls 24 pk",
-    "price_label": "R129,99",
-    "was_label": null,
-    "where": "Not stated",
-    "until_label": "until Sun 6 Dec"
-   }
-  ]
+  "specials": []
  },
  "staff": {
   "days": [
    {
-    "date": "2026-12-06",
-    "label": "Today",
-    "working": [],
-    "away": []
-   },
-   {
     "date": "2026-12-07",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [
      {
       "name": "Lydia"
@@ -341,7 +292,7 @@
    },
    {
     "date": "2026-12-08",
-    "label": "Tue 8 Dec",
+    "label": "Tomorrow",
     "working": [],
     "away": []
    },
@@ -377,6 +328,12 @@
    {
     "date": "2026-12-12",
     "label": "Sat 12 Dec",
+    "working": [],
+    "away": []
+   },
+   {
+    "date": "2026-12-13",
+    "label": "Sun 13 Dec",
     "working": [],
     "away": []
    }
