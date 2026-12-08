@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated_at": "2026-12-07T21:04:19+02:00",
- "stale_after": "2026-12-08T09:00:00+02:00",
+ "generated_at": "2026-12-08T06:05:37+02:00",
+ "stale_after": "2026-12-08T09:05:37+02:00",
  "home": {
-  "line": "4 things need attention · Bin day today",
+  "line": "4 things need attention",
   "attention": 4,
   "today_events": 0,
   "open_orders": 0,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "33 days late",
+   "when_label": "34 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "19 days late",
+   "when_label": "20 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "10 days late",
+   "when_label": "11 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Groceries over budget for December",
    "when": "2026-12-02",
-   "when_label": "5 days late",
+   "when_label": "6 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -92,12 +92,10 @@
   }
  ],
  "today": {
-  "date": "2026-12-07",
-  "label": "Monday 7 December",
+  "date": "2026-12-08",
+  "label": "Tuesday 8 December",
   "events": [],
-  "notes": [
-   "Bin day today"
-  ]
+  "notes": []
  },
  "coming_up": {
   "days": [
@@ -139,15 +137,15 @@
    {
     "title": "Crystal Springs Trip with Govenders",
     "date": "2026-12-14",
-    "label": "in 7 days",
-    "days": 7,
+    "label": "in 6 days",
+    "days": 6,
     "who": "both"
    },
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 17 days",
-    "days": 17,
+    "label": "in 16 days",
+    "days": 16,
     "who": "ravisha"
    }
   ],
@@ -278,27 +276,14 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-07",
-    "label": "Today",
-    "working": [
-     {
-      "name": "Lydia"
-     },
-     {
-      "name": "Nozwelo"
-     }
-    ],
-    "away": []
-   },
-   {
     "date": "2026-12-08",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [],
     "away": []
    },
    {
     "date": "2026-12-09",
-    "label": "Wed 9 Dec",
+    "label": "Tomorrow",
     "working": [
      {
       "name": "Lydia"
@@ -335,6 +320,16 @@
     "date": "2026-12-13",
     "label": "Sun 13 Dec",
     "working": [],
+    "away": []
+   },
+   {
+    "date": "2026-12-14",
+    "label": "Mon 14 Dec",
+    "working": [
+     {
+      "name": "Lydia"
+     }
+    ],
     "away": []
    }
   ]
