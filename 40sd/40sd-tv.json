@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-09T06:05:26+02:00",
- "stale_after": "2026-12-09T09:05:26+02:00",
+ "generated_at": "2026-12-09T07:04:10+02:00",
+ "stale_after": "2026-12-09T10:04:10+02:00",
  "home": {
   "line": "4 things need attention",
   "attention": 4,
@@ -283,7 +283,35 @@
     "marked_by": "Kumaran"
    }
   ],
-  "specials": []
+  "specials": [
+   {
+    "item": "Butter",
+    "shop": "Woolworths",
+    "product": "Salted Butter 500 g",
+    "price_label": "R80",
+    "was_label": null,
+    "where": "Not stated",
+    "until_label": "until Sun 20 Dec"
+   },
+   {
+    "item": "Milk",
+    "shop": "Woolworths",
+    "product": "Long Life Milk 6 x 1 L (full cream, low fat or fat free)",
+    "price_label": "R99,99",
+    "was_label": null,
+    "where": "Not stated",
+    "until_label": "until Sun 20 Dec"
+   },
+   {
+    "item": "Toilet paper",
+    "shop": "Woolworths",
+    "product": "Baby Soft 2-Ply Toilet Paper 18-pack",
+    "price_label": "R139,99",
+    "was_label": null,
+    "where": "Not stated",
+    "until_label": "until Sun 20 Dec"
+   }
+  ]
  },
  "staff": {
   "days": [
