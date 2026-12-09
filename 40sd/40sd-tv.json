@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T21:05:21+02:00",
- "stale_after": "2026-12-09T09:00:00+02:00",
+ "generated_at": "2026-12-09T06:05:26+02:00",
+ "stale_after": "2026-12-09T09:05:26+02:00",
  "home": {
   "line": "4 things need attention",
   "attention": 4,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "34 days late",
+   "when_label": "35 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "20 days late",
+   "when_label": "21 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "11 days late",
+   "when_label": "12 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Groceries over budget for December",
    "when": "2026-12-02",
-   "when_label": "6 days late",
+   "when_label": "7 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -92,8 +92,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-08",
-  "label": "Tuesday 8 December",
+  "date": "2026-12-09",
+  "label": "Wednesday 9 December",
   "events": [],
   "notes": []
  },
@@ -131,21 +131,33 @@
       "time": null
      }
     ]
+   },
+   {
+    "date": "2026-12-16",
+    "label": "Wed 16 Dec",
+    "items": [
+     {
+      "title": "Day of Reconciliation",
+      "type": "holiday",
+      "who": "both",
+      "time": null
+     }
+    ]
    }
   ],
   "countdowns": [
    {
     "title": "Crystal Springs Trip with Govenders",
     "date": "2026-12-14",
-    "label": "in 6 days",
-    "days": 6,
+    "label": "in 5 days",
+    "days": 5,
     "who": "both"
    },
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 16 days",
-    "days": 16,
+    "label": "in 15 days",
+    "days": 15,
     "who": "ravisha"
    }
   ],
@@ -276,14 +288,8 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-08",
-    "label": "Today",
-    "working": [],
-    "away": []
-   },
-   {
     "date": "2026-12-09",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [
      {
       "name": "Lydia"
@@ -296,7 +302,7 @@
    },
    {
     "date": "2026-12-10",
-    "label": "Thu 10 Dec",
+    "label": "Tomorrow",
     "working": [],
     "away": []
    },
@@ -330,6 +336,12 @@
       "name": "Lydia"
      }
     ],
+    "away": []
+   },
+   {
+    "date": "2026-12-15",
+    "label": "Tue 15 Dec",
+    "working": [],
     "away": []
    }
   ]
