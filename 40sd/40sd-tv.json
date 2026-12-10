@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T06:05:22+02:00",
- "stale_after": "2026-12-10T09:05:22+02:00",
+ "generated_at": "2026-12-10T07:05:29+02:00",
+ "stale_after": "2026-12-10T10:05:29+02:00",
  "home": {
   "line": "4 things need attention",
   "attention": 4,
@@ -301,6 +301,15 @@
     "was_label": null,
     "where": "Not stated",
     "until_label": "until Sun 20 Dec"
+   },
+   {
+    "item": "Toilet paper",
+    "shop": "Clicks",
+    "product": "Payless 2-Ply Toilet Paper 18 Rolls",
+    "price_label": "R99,99",
+    "was_label": null,
+    "where": "Not stated",
+    "until_label": "until Wed 16 Dec"
    },
    {
     "item": "Toilet paper",
