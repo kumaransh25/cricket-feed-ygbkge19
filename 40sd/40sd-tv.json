@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-11T06:05:22+02:00",
- "stale_after": "2026-12-11T09:05:22+02:00",
+ "generated_at": "2026-12-11T07:05:19+02:00",
+ "stale_after": "2026-12-11T10:05:19+02:00",
  "home": {
   "line": "5 things need attention",
   "attention": 5,
@@ -310,6 +310,15 @@
     "was_label": null,
     "where": "Not stated",
     "until_label": "until Wed 16 Dec"
+   },
+   {
+    "item": "Toilet paper",
+    "shop": "Clicks",
+    "product": "Baby Soft White Toilet Paper 2 Ply 18 Rolls",
+    "price_label": "R125",
+    "was_label": "R180",
+    "where": "Not stated",
+    "until_label": "until Mon 28 Dec"
    },
    {
     "item": "Toilet paper",
