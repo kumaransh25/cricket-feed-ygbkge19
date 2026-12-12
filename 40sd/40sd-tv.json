@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-11T21:05:35+02:00",
- "stale_after": "2026-12-12T09:00:00+02:00",
+ "generated_at": "2026-12-12T06:05:30+02:00",
+ "stale_after": "2026-12-12T09:05:30+02:00",
  "home": {
   "line": "5 things need attention",
   "attention": 5,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "37 days late",
+   "when_label": "38 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "23 days late",
+   "when_label": "24 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "14 days late",
+   "when_label": "15 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Groceries over budget for December",
    "when": "2026-12-02",
-   "when_label": "9 days late",
+   "when_label": "10 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -92,8 +92,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-11",
-  "label": "Friday 11 December",
+  "date": "2026-12-12",
+  "label": "Saturday 12 December",
   "events": [],
   "notes": []
  },
@@ -149,15 +149,15 @@
    {
     "title": "Crystal Springs Trip with Govenders",
     "date": "2026-12-14",
-    "label": "in 3 days",
-    "days": 3,
+    "label": "in 2 days",
+    "days": 2,
     "who": "both"
    },
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 13 days",
-    "days": 13,
+    "label": "in 12 days",
+    "days": 12,
     "who": "ravisha"
    }
   ],
@@ -334,24 +334,14 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-11",
-    "label": "Today",
-    "working": [
-     {
-      "name": "Lydia"
-     }
-    ],
-    "away": []
-   },
-   {
     "date": "2026-12-12",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [],
     "away": []
    },
    {
     "date": "2026-12-13",
-    "label": "Sun 13 Dec",
+    "label": "Tomorrow",
     "working": [],
     "away": []
    },
@@ -388,6 +378,16 @@
     "date": "2026-12-17",
     "label": "Thu 17 Dec",
     "working": [],
+    "away": []
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Fri 18 Dec",
+    "working": [
+     {
+      "name": "Lydia"
+     }
+    ],
     "away": []
    }
   ]
