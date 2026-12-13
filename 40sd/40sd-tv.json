@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T19:05:28+02:00",
- "stale_after": "2026-12-13T22:05:28+02:00",
+ "generated_at": "2026-12-13T20:04:14+02:00",
+ "stale_after": "2026-12-13T23:04:14+02:00",
  "home": {
   "line": "5 things need attention · Bin day tomorrow",
   "attention": 5,
@@ -245,7 +245,7 @@
    },
    {
     "date": "2026-12-24",
-    "label": "Staff pay day (Lydia, Nozwelo)"
+    "label": "Staff pay day (Lydia, Memorie, Nozwelo)"
    },
    {
     "date": "2026-12-28",
@@ -261,7 +261,7 @@
    },
    {
     "date": "2027-01-25",
-    "label": "Staff pay day (Lydia, Nozwelo)"
+    "label": "Staff pay day (Lydia, Memorie, Nozwelo)"
    },
    {
     "date": "2027-01-28",
@@ -347,6 +347,10 @@
     "working": [
      {
       "name": "Lydia"
+     },
+     {
+      "name": "Memorie",
+      "note": "standing in for Lydia"
      }
     ],
     "away": []
@@ -354,7 +358,12 @@
    {
     "date": "2026-12-15",
     "label": "Tue 15 Dec",
-    "working": [],
+    "working": [
+     {
+      "name": "Luweh",
+      "note": "moved from Wed 16 Dec"
+     }
+    ],
     "away": []
    },
    {
@@ -365,10 +374,16 @@
       "name": "Lydia"
      },
      {
-      "name": "Luweh"
+      "name": "Memorie",
+      "note": "standing in for Lydia"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "name": "Luweh",
+      "why": "Moved to Tue 15 Dec"
+     }
+    ]
    },
    {
     "date": "2026-12-17",
@@ -382,6 +397,10 @@
     "working": [
      {
       "name": "Lydia"
+     },
+     {
+      "name": "Memorie",
+      "note": "standing in for Lydia"
      }
     ],
     "away": []
