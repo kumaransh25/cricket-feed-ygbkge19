@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-15T21:04:46+02:00",
- "stale_after": "2026-12-16T09:00:00+02:00",
+ "generated_at": "2026-12-16T06:04:49+02:00",
+ "stale_after": "2026-12-16T09:04:49+02:00",
  "home": {
   "line": "5 things need attention · 3 events today",
   "attention": 5,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "41 days late",
+   "when_label": "42 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "27 days late",
+   "when_label": "28 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "18 days late",
+   "when_label": "19 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Groceries over budget for December",
    "when": "2026-12-02",
-   "when_label": "13 days late",
+   "when_label": "14 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -92,8 +92,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-15",
-  "label": "Tuesday 15 December",
+  "date": "2026-12-16",
+  "label": "Wednesday 16 December",
   "events": [
    {
     "title": "Crystal Springs Trip with Govenders",
@@ -114,22 +114,12 @@
     "until": "Fri 18 Dec"
    }
   ],
-  "notes": []
+  "notes": [
+   "Day of Reconciliation"
+  ]
  },
  "coming_up": {
   "days": [
-   {
-    "date": "2026-12-16",
-    "label": "Tomorrow",
-    "items": [
-     {
-      "title": "Day of Reconciliation",
-      "type": "holiday",
-      "who": "both",
-      "time": null
-     }
-    ]
-   },
    {
     "date": "2026-12-21",
     "label": "Mon 21 Dec",
@@ -154,15 +144,15 @@
    {
     "title": "Crystal Springs Trip with Govenders",
     "date": "2026-12-14",
-    "label": "yesterday",
-    "days": -1,
+    "label": "2 days ago",
+    "days": -2,
     "who": "both"
    },
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 9 days",
-    "days": 9,
+    "label": "in 8 days",
+    "days": 8,
     "who": "ravisha"
    }
   ],
@@ -339,19 +329,8 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-15",
-    "label": "Today",
-    "working": [
-     {
-      "name": "Luweh",
-      "note": "moved from Wed 16 Dec"
-     }
-    ],
-    "away": []
-   },
-   {
     "date": "2026-12-16",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [
      {
       "name": "Lydia"
@@ -370,7 +349,7 @@
    },
    {
     "date": "2026-12-17",
-    "label": "Thu 17 Dec",
+    "label": "Tomorrow",
     "working": [],
     "away": []
    },
@@ -415,6 +394,12 @@
       "note": "standing in for Lydia"
      }
     ],
+    "away": []
+   },
+   {
+    "date": "2026-12-22",
+    "label": "Tue 22 Dec",
+    "working": [],
     "away": []
    }
   ]
