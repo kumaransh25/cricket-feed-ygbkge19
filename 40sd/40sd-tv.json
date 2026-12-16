@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T06:04:49+02:00",
- "stale_after": "2026-12-16T09:04:49+02:00",
+ "generated_at": "2026-12-16T07:04:43+02:00",
+ "stale_after": "2026-12-16T10:04:43+02:00",
  "home": {
   "line": "5 things need attention · 3 events today",
   "attention": 5,
@@ -323,6 +323,15 @@
     "was_label": null,
     "where": "Not stated",
     "until_label": "until Sun 20 Dec"
+   },
+   {
+    "item": "Toilet paper",
+    "shop": "Checkers",
+    "product": "Baby Soft Fresh White Toilet Rolls 24",
+    "price_label": "R149,99",
+    "was_label": "R219,99",
+    "where": "Not stated",
+    "until_label": "until Sun 27 Dec"
    }
   ]
  },
