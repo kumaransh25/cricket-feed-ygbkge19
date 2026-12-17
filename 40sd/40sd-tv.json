@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T06:04:59+02:00",
- "stale_after": "2026-12-17T09:04:59+02:00",
+ "generated_at": "2026-12-17T07:05:05+02:00",
+ "stale_after": "2026-12-17T10:05:05+02:00",
  "home": {
   "line": "6 things need attention · 3 events today",
   "attention": 6,
@@ -338,6 +338,15 @@
    },
    {
     "item": "Toilet paper",
+    "shop": "Checkers",
+    "product": "Housebrand Hyper Value 2-Ply Soft Mini Toilet Paper 30's",
+    "price_label": "R129,99",
+    "was_label": "R149,99",
+    "where": "Not stated",
+    "until_label": "until Sun 27 Dec"
+   },
+   {
+    "item": "Toilet paper",
     "shop": "Woolworths",
     "product": "Baby Soft 2-Ply Toilet Paper 18-pack",
     "price_label": "R139,99",
@@ -351,6 +360,15 @@
     "product": "Baby Soft Fresh White Toilet Rolls 24",
     "price_label": "R149,99",
     "was_label": "R219,99",
+    "where": "Not stated",
+    "until_label": "until Sun 27 Dec"
+   },
+   {
+    "item": "Toilet paper",
+    "shop": "Pick n Pay",
+    "product": "Chimes Toilet Paper 2 Ply Ultra Soft 48s",
+    "price_label": "R290",
+    "was_label": "R329,99",
     "where": "Not stated",
     "until_label": "until Sun 27 Dec"
    }
