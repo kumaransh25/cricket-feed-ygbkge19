@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T21:04:55+02:00",
- "stale_after": "2026-12-17T09:00:00+02:00",
+ "generated_at": "2026-12-17T06:04:59+02:00",
+ "stale_after": "2026-12-17T09:04:59+02:00",
  "home": {
-  "line": "5 things need attention · 3 events today",
-  "attention": 5,
+  "line": "6 things need attention · 3 events today",
+  "attention": 6,
   "today_events": 3,
   "open_orders": 0,
   "running_low": 1
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "42 days late",
+   "when_label": "43 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "28 days late",
+   "when_label": "29 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "19 days late",
+   "when_label": "20 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Groceries over budget for December",
    "when": "2026-12-02",
-   "when_label": "14 days late",
+   "when_label": "15 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -55,14 +55,14 @@
    "group": "week",
    "text": "Municipal account for December",
    "when": "2026-12-18",
-   "when_label": "Due Fri 18 Dec",
+   "when_label": "Due tomorrow",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
   },
   {
    "id": "staff-payrun-2026-12",
-   "group": "soon",
+   "group": "week",
    "text": "Staff pay run for December",
    "when": "2026-12-24",
    "when_label": "Due Thu 24 Dec",
@@ -92,8 +92,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-16",
-  "label": "Wednesday 16 December",
+  "date": "2026-12-17",
+  "label": "Thursday 17 December",
   "events": [
    {
     "title": "Crystal Springs Trip with Govenders",
@@ -114,9 +114,7 @@
     "until": "Fri 18 Dec"
    }
   ],
-  "notes": [
-   "Day of Reconciliation"
-  ]
+  "notes": []
  },
  "coming_up": {
   "days": [
@@ -127,6 +125,38 @@
      {
       "title": "Bin day",
       "type": "bin",
+      "who": "both",
+      "time": null
+     }
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "label": "Thu 24 Dec",
+    "items": [
+     {
+      "title": "Ravisha Durbs Xmas Trip",
+      "type": "trip",
+      "who": "ravisha",
+      "time": null,
+      "sub": null
+     },
+     {
+      "title": "Ravishas December Leave Part 2",
+      "type": "leave",
+      "who": "ravisha",
+      "time": null,
+      "sub": null
+     },
+     {
+      "title": "Ravisha's pay day",
+      "type": "payday",
+      "who": "both",
+      "time": null
+     },
+     {
+      "title": "Staff pay day (Lydia, Memorie, Nozwelo)",
+      "type": "payday",
       "who": "both",
       "time": null
      }
@@ -144,15 +174,15 @@
    {
     "title": "Crystal Springs Trip with Govenders",
     "date": "2026-12-14",
-    "label": "2 days ago",
-    "days": -2,
+    "label": "3 days ago",
+    "days": -3,
     "who": "both"
    },
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 8 days",
-    "days": 8,
+    "label": "in 7 days",
+    "days": 7,
     "who": "ravisha"
    }
   ],
@@ -300,15 +330,6 @@
    {
     "item": "Toilet paper",
     "shop": "Clicks",
-    "product": "Payless 2-Ply Toilet Paper 18 Rolls",
-    "price_label": "R99,99",
-    "was_label": null,
-    "where": "Not stated",
-    "until_label": "until Wed 16 Dec"
-   },
-   {
-    "item": "Toilet paper",
-    "shop": "Clicks",
     "product": "Baby Soft White Toilet Paper 2 Ply 18 Rolls",
     "price_label": "R125",
     "was_label": "R180",
@@ -338,33 +359,14 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-16",
-    "label": "Today",
-    "working": [
-     {
-      "name": "Lydia"
-     },
-     {
-      "name": "Memorie",
-      "note": "standing in for Lydia"
-     }
-    ],
-    "away": [
-     {
-      "name": "Luweh",
-      "why": "Moved to Tue 15 Dec"
-     }
-    ]
-   },
-   {
     "date": "2026-12-17",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [],
     "away": []
    },
    {
     "date": "2026-12-18",
-    "label": "Fri 18 Dec",
+    "label": "Tomorrow",
     "working": [
      {
       "name": "Lydia"
@@ -409,6 +411,23 @@
     "date": "2026-12-22",
     "label": "Tue 22 Dec",
     "working": [],
+    "away": []
+   },
+   {
+    "date": "2026-12-23",
+    "label": "Wed 23 Dec",
+    "working": [
+     {
+      "name": "Lydia"
+     },
+     {
+      "name": "Luweh"
+     },
+     {
+      "name": "Memorie",
+      "note": "standing in for Lydia"
+     }
+    ],
     "away": []
    }
   ]
