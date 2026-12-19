@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T07:06:11+02:00",
- "stale_after": "2026-12-19T10:06:11+02:00",
+ "generated_at": "2026-12-19T09:05:11+02:00",
+ "stale_after": "2026-12-19T12:05:11+02:00",
  "home": {
   "line": "6 things need attention · 1 event today",
   "attention": 6,
@@ -53,7 +53,7 @@
   {
    "id": "bill-municipal-2026-12",
    "group": "overdue",
-   "text": "Municipal account for December",
+   "text": "Overdue: Municipal account for December",
    "when": "2026-12-18",
    "when_label": "1 day late",
    "who": "ravisha",
@@ -87,6 +87,16 @@
    "when": "2027-01-04",
    "when_label": "Due Mon 4 Jan",
    "who": "kumaran",
+   "feature": "Bills",
+   "icon": "receipt"
+  },
+  {
+   "id": "bill-municipal-2027-01",
+   "group": "soon",
+   "text": "Municipal account for January",
+   "when": "2027-01-18",
+   "when_label": "Due Mon 18 Jan",
+   "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
   }
