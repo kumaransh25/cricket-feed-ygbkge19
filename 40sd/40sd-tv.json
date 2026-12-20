@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T21:06:18+02:00",
- "stale_after": "2026-12-20T09:00:00+02:00",
+ "generated_at": "2026-12-20T06:06:21+02:00",
+ "stale_after": "2026-12-20T09:06:21+02:00",
  "home": {
-  "line": "6 things need attention · 1 event today",
+  "line": "6 things need attention · 1 event today · Bin day tomorrow",
   "attention": 6,
   "today_events": 1,
   "open_orders": 0,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "45 days late",
+   "when_label": "46 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "31 days late",
+   "when_label": "32 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "22 days late",
+   "when_label": "23 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Groceries over budget for December",
    "when": "2026-12-02",
-   "when_label": "17 days late",
+   "when_label": "18 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -55,7 +55,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for December",
    "when": "2026-12-18",
-   "when_label": "1 day late",
+   "when_label": "2 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -102,8 +102,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-19",
-  "label": "Saturday 19 December",
+  "date": "2026-12-20",
+  "label": "Sunday 20 December",
   "events": [
    {
     "title": "Kumarans December Leave",
@@ -112,13 +112,15 @@
     "until": "Fri 1 Jan"
    }
   ],
-  "notes": []
+  "notes": [
+   "Bin day tomorrow"
+  ]
  },
  "coming_up": {
   "days": [
    {
     "date": "2026-12-21",
-    "label": "Mon 21 Dec",
+    "label": "Tomorrow",
     "items": [
      {
       "title": "Bin day",
@@ -189,8 +191,8 @@
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 5 days",
-    "days": 5,
+    "label": "in 4 days",
+    "days": 4,
     "who": "ravisha"
    }
   ],
@@ -394,20 +396,14 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "label": "Today",
     "working": [],
     "away": []
    },
    {
-    "date": "2026-12-20",
-    "label": "Tomorrow",
-    "working": [],
-    "away": []
-   },
-   {
     "date": "2026-12-21",
-    "label": "Mon 21 Dec",
+    "label": "Tomorrow",
     "working": [
      {
       "name": "Lydia"
@@ -463,6 +459,12 @@
       "note": "standing in for Lydia"
      }
     ],
+    "away": []
+   },
+   {
+    "date": "2026-12-26",
+    "label": "Sat 26 Dec",
+    "working": [],
     "away": []
    }
   ]
