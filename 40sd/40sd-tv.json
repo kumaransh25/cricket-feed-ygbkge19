@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T08:05:14+02:00",
- "stale_after": "2026-12-21T11:05:14+02:00",
+ "generated_at": "2026-12-21T10:06:24+02:00",
+ "stale_after": "2026-12-21T13:06:24+02:00",
  "home": {
   "line": "6 things need attention · 1 event today · Bin day today",
   "attention": 6,
   "today_events": 1,
   "open_orders": 0,
-  "running_low": 1
+  "running_low": 2
  },
  "needs_attention": [
   {
@@ -327,6 +327,13 @@
     "group": "Toiletries and pharmacy",
     "shop": "Any shop",
     "since_label": "since Tue 1 Dec",
+    "marked_by": "Kumaran"
+   },
+   {
+    "name": "Firelighters",
+    "group": "Braai Lapa",
+    "shop": "Checkers",
+    "since_label": "since today",
     "marked_by": "Kumaran"
    }
   ],
