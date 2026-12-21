@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T06:06:32+02:00",
- "stale_after": "2026-12-21T09:06:32+02:00",
+ "generated_at": "2026-12-21T07:05:10+02:00",
+ "stale_after": "2026-12-21T10:05:10+02:00",
  "home": {
   "line": "6 things need attention · 1 event today · Bin day today",
   "attention": 6,
@@ -364,6 +364,15 @@
     "product": "Baby Soft Fresh White Toilet Rolls 24",
     "price_label": "R149,99",
     "was_label": "R219,99",
+    "where": "Not stated",
+    "until_label": "until Sun 27 Dec"
+   },
+   {
+    "item": "Toilet paper",
+    "shop": "Pick n Pay",
+    "product": "Angel Soft Toilet Tissue Virgin 1 Ply 24s",
+    "price_label": "R160",
+    "was_label": "R239,98",
     "where": "Not stated",
     "until_label": "until Sun 27 Dec"
    },
