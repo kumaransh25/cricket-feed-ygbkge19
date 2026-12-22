@@ -1,9 +1,9 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T21:06:18+02:00",
- "stale_after": "2026-12-22T09:00:00+02:00",
+ "generated_at": "2026-12-22T06:04:40+02:00",
+ "stale_after": "2026-12-22T09:04:40+02:00",
  "home": {
-  "line": "6 things need attention · 1 event today · Bin day today",
+  "line": "6 things need attention · 1 event today",
   "attention": 6,
   "today_events": 1,
   "open_orders": 0,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "47 days late",
+   "when_label": "48 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "33 days late",
+   "when_label": "34 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,18 +35,8 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "24 days late",
+   "when_label": "25 days late",
    "who": "kumaran",
-   "feature": "Money",
-   "icon": "wallet"
-  },
-  {
-   "id": "money-over-groceries-2026-12",
-   "group": "overdue",
-   "text": "Groceries over budget for December",
-   "when": "2026-12-02",
-   "when_label": "19 days late",
-   "who": "shared",
    "feature": "Money",
    "icon": "wallet"
   },
@@ -55,7 +45,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for December",
    "when": "2026-12-18",
-   "when_label": "3 days late",
+   "when_label": "4 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -69,6 +59,16 @@
    "who": "shared",
    "feature": "Staff",
    "icon": "users"
+  },
+  {
+   "id": "money-transfer-2026-12",
+   "group": "week",
+   "text": "Transfer to Ravisha for December",
+   "when": "2026-12-28",
+   "when_label": "Due Mon 28 Dec",
+   "who": "kumaran",
+   "feature": "Money",
+   "icon": "wallet"
   },
   {
    "id": "bill-fibre-2027-01",
@@ -102,8 +102,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-21",
-  "label": "Monday 21 December",
+  "date": "2026-12-22",
+  "label": "Tuesday 22 December",
   "events": [
    {
     "title": "Kumarans December Leave",
@@ -112,9 +112,7 @@
     "until": "Fri 1 Jan"
    }
   ],
-  "notes": [
-   "Bin day today"
-  ]
+  "notes": []
  },
  "coming_up": {
   "days": [
@@ -203,8 +201,8 @@
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 3 days",
-    "days": 3,
+    "label": "in 2 days",
+    "days": 2,
     "who": "ravisha"
    }
   ],
@@ -333,7 +331,7 @@
     "name": "Firelighters",
     "group": "Braai Lapa",
     "shop": "Checkers",
-    "since_label": "since today",
+    "since_label": "since Mon 21 Dec",
     "marked_by": "Kumaran"
    }
   ],
@@ -397,49 +395,38 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-21",
-    "label": "Today",
-    "working": [
-     {
-      "name": "Lydia"
-     },
-     {
-      "name": "Nozwelo"
-     },
-     {
-      "name": "Memorie",
-      "note": "standing in for Lydia"
-     }
-    ],
-    "away": []
-   },
-   {
     "date": "2026-12-22",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [],
     "away": []
    },
    {
     "date": "2026-12-23",
-    "label": "Wed 23 Dec",
+    "label": "Tomorrow",
     "working": [
      {
       "name": "Lydia"
      },
      {
       "name": "Luweh"
-     },
-     {
-      "name": "Memorie",
-      "note": "standing in for Lydia"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "name": "Memorie",
+      "why": "Not coming"
+     }
+    ]
    },
    {
     "date": "2026-12-24",
     "label": "Thu 24 Dec",
-    "working": [],
+    "working": [
+     {
+      "name": "Memorie",
+      "note": "moved from Fri 25 Dec"
+     }
+    ],
     "away": []
    },
    {
@@ -448,13 +435,14 @@
     "working": [
      {
       "name": "Lydia"
-     },
-     {
-      "name": "Memorie",
-      "note": "standing in for Lydia"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "name": "Memorie",
+      "why": "Moved to Thu 24 Dec"
+     }
+    ]
    },
    {
     "date": "2026-12-26",
@@ -466,6 +454,20 @@
     "date": "2026-12-27",
     "label": "Sun 27 Dec",
     "working": [],
+    "away": []
+   },
+   {
+    "date": "2026-12-28",
+    "label": "Mon 28 Dec",
+    "working": [
+     {
+      "name": "Lydia"
+     },
+     {
+      "name": "Memorie",
+      "note": "standing in for Lydia"
+     }
+    ],
     "away": []
    }
   ]
