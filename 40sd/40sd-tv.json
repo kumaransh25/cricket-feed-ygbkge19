@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T21:04:42+02:00",
- "stale_after": "2026-12-23T09:00:00+02:00",
+ "generated_at": "2026-12-23T06:05:59+02:00",
+ "stale_after": "2026-12-23T09:05:59+02:00",
  "home": {
   "line": "6 things need attention · 1 event today",
   "attention": 6,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "48 days late",
+   "when_label": "49 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "34 days late",
+   "when_label": "35 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "25 days late",
+   "when_label": "26 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for December",
    "when": "2026-12-18",
-   "when_label": "4 days late",
+   "when_label": "5 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -55,7 +55,7 @@
    "group": "week",
    "text": "Staff pay run for December",
    "when": "2026-12-24",
-   "when_label": "Due Thu 24 Dec",
+   "when_label": "Due tomorrow",
    "who": "shared",
    "feature": "Staff",
    "icon": "users"
@@ -102,8 +102,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-22",
-  "label": "Tuesday 22 December",
+  "date": "2026-12-23",
+  "label": "Wednesday 23 December",
   "events": [
    {
     "title": "Kumarans December Leave",
@@ -118,7 +118,7 @@
   "days": [
    {
     "date": "2026-12-24",
-    "label": "Thu 24 Dec",
+    "label": "Tomorrow",
     "items": [
      {
       "title": "Ravisha Durbs Xmas Trip",
@@ -201,8 +201,8 @@
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "in 2 days",
-    "days": 2,
+    "label": "tomorrow",
+    "days": 1,
     "who": "ravisha"
    }
   ],
@@ -395,14 +395,8 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-22",
-    "label": "Today",
-    "working": [],
-    "away": []
-   },
-   {
     "date": "2026-12-23",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [
      {
       "name": "Lydia"
@@ -420,7 +414,7 @@
    },
    {
     "date": "2026-12-24",
-    "label": "Thu 24 Dec",
+    "label": "Tomorrow",
     "working": [
      {
       "name": "Memorie",
@@ -468,6 +462,12 @@
       "note": "standing in for Lydia"
      }
     ],
+    "away": []
+   },
+   {
+    "date": "2026-12-29",
+    "label": "Tue 29 Dec",
+    "working": [],
     "away": []
    }
   ]
