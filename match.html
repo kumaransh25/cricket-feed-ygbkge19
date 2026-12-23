@@ -54,7 +54,7 @@ input{flex:1;min-width:0;background:var(--bg);color:var(--ink);border:1px solid 
 <div id="vid" class="vid none"></div>
 <main class="wrap">
   <h1 id="title">Match screen</h1>
-  <div class="bar"><span id="ytn" class="small muted"></span><span class="acts"><a id="ytb" class="btn small" target="_blank" rel="noopener" hidden>YouTube app</a> <a id="lms" class="btn small" target="_blank" rel="noopener" hidden>LMS</a></span></div>
+  <div class="bar"><span id="ytn" class="small muted"></span><span class="acts"><a class="btn small" href="watch.html">All games</a> <a id="ytb" class="btn small" target="_blank" rel="noopener" hidden>YouTube app</a> <a id="lms" class="btn small" target="_blank" rel="noopener" hidden>LMS</a></span></div>
   <div id="board" class="card"><span class="muted">Loading the scoreboard…</span></div>
   <p class="small muted">Scores from LMS, refreshed every 15 seconds while this page is open. The coach is in your Cricket Hub.</p>
 </main>
@@ -89,9 +89,9 @@ function drawVid(){var id=YT||PASTE[M]||FEEDYT||'';if(id===shown&&id)return;show
   v.className='vid none';var inp=el('input',{type:'text',inputmode:'url',placeholder:'Paste the YouTube link','aria-label':'YouTube link'});
   var f2=el('form',{},inp,el('button',{class:'btn',type:'submit'},'Play'));
   f2.onsubmit=function(e){e.preventDefault();var x=ytId(inp.value);if(!x){inp.focus();return;}PASTE[M]=x;try{localStorage.setItem('matchYt',JSON.stringify(PASTE));}catch(er){}drawVid();};
-  v.append(el('div',{class:'in'},el('b',{},'No stream link yet'),
-    el('span',{class:'small muted'},'Tap "Find the stream" in the hub’s Live module, or find it on LMS’s YouTube channel and paste the link here.'),
-    el('div',{class:'bar'},el('a',{class:'btn yt',href:'https://www.youtube.com/@lastmanstandst20cricket/streams',target:'_blank',rel:'noopener'},'LMS on YouTube')),f2));}
+  v.append(el('div',{class:'in'},el('b',{},'Get this game\'s video'),
+    el('span',{class:'small muted'},'The button opens YouTube at this exact game. It works once LMS has started the stream. To watch it here next to the score, copy its link and paste it below.'),
+    el('div',{class:'bar'},el('a',{class:'btn yt',href:'https://www.youtube.com/@lastmanstandst20cricket/search?query='+M,target:'_blank',rel:'noopener'},'Open it on YouTube')),f2));}
 var FEEDYT='',feedAt=0;
 function feed(){if(YT||PASTE[M]||Date.now()-feedAt<5*60e3)return;feedAt=Date.now();
   fetch('cricket-hub-tv.json?ts='+Math.floor(Date.now()/60e3),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){var id=j&&j.meta&&j.meta.liveYt&&j.meta.liveYt[M];if(id&&/^[\w-]{11}$/.test(id)){FEEDYT=id;drawVid();}}).catch(function(){});}
