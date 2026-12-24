@@ -91,7 +91,7 @@ function drawVid(){var id=YT||PASTE[M]||FEEDYT||'';if(id===shown&&id)return;show
   f2.onsubmit=function(e){e.preventDefault();var x=ytId(inp.value);if(!x){inp.focus();return;}PASTE[M]=x;try{localStorage.setItem('matchYt',JSON.stringify(PASTE));}catch(er){}drawVid();};
   v.append(el('div',{class:'in'},el('b',{},'Get this game\'s video'),
     el('span',{class:'small muted'},'The button opens YouTube at this exact game. It works once LMS has started the stream. To watch it here next to the score, copy its link and paste it below.'),
-    el('div',{class:'bar'},el('a',{class:'btn yt',href:'https://www.youtube.com/@lastmanstandst20cricket/search?query='+M,target:'_blank',rel:'noopener'},'Open it on YouTube')),f2));}
+    el('div',{class:'bar'},el('a',{class:'btn yt',href:'https://www.youtube.com/results?search_query='+encodeURIComponent('"fixtureid='+M+'"'),target:'_blank',rel:'noopener'},'Open it on YouTube')),f2));}
 var FEEDYT='',feedAt=0;
 function feed(){if(YT||PASTE[M]||Date.now()-feedAt<5*60e3)return;feedAt=Date.now();
   fetch('cricket-hub-tv.json?ts='+Math.floor(Date.now()/60e3),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){var id=j&&j.meta&&j.meta.liveYt&&j.meta.liveYt[M];if(id&&/^[\w-]{11}$/.test(id)){FEEDYT=id;drawVid();}}).catch(function(){});}
