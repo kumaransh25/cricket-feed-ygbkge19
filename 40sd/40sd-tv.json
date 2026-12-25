@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T16:05:39+02:00",
- "stale_after": "2026-12-25T19:05:39+02:00",
+ "generated_at": "2026-12-25T18:05:42+02:00",
+ "stale_after": "2026-12-25T21:05:42+02:00",
  "home": {
   "line": "6 things need attention · 3 events today",
   "attention": 6,
@@ -271,6 +271,14 @@
    }
   ],
   "pay_days": [
+   {
+    "date": "2026-12-18",
+    "label": "Staff pay day (Amy)"
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Staff pay day (Amy)"
+   },
    {
     "date": "2026-12-24",
     "label": "Ravisha's pay day"
