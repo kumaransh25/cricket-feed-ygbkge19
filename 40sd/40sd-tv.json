@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T06:05:54+02:00",
- "stale_after": "2026-12-25T09:05:54+02:00",
+ "generated_at": "2026-12-25T07:05:57+02:00",
+ "stale_after": "2026-12-25T10:05:57+02:00",
  "home": {
   "line": "6 things need attention · 3 events today",
   "attention": 6,
@@ -325,6 +325,15 @@
    }
   ],
   "specials": [
+   {
+    "item": "Firelighters",
+    "shop": "Checkers",
+    "product": "Firelighters",
+    "price_label": "R24,99",
+    "was_label": "R27,77",
+    "where": "Not stated",
+    "until_label": "until Sun 27 Dec"
+   },
    {
     "item": "Toilet paper",
     "shop": "Clicks",
