@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-26T06:05:46+02:00",
- "stale_after": "2026-12-26T09:05:46+02:00",
+ "generated_at": "2026-12-26T07:05:50+02:00",
+ "stale_after": "2026-12-26T10:05:50+02:00",
  "home": {
   "line": "6 things need attention · 3 events today",
   "attention": 6,
@@ -341,6 +341,24 @@
     "until_label": "until Sun 27 Dec"
    },
    {
+    "item": "Firelighters",
+    "shop": "Checkers",
+    "product": "Bic Pre-Cut Firelighters Cubes",
+    "price_label": "R26,99",
+    "was_label": "R39,99",
+    "where": "Not stated",
+    "until_label": "found Sat 26 Dec"
+   },
+   {
+    "item": "Firelighters",
+    "shop": "Checkers",
+    "product": "Housebrand Hyper Value Firelighters",
+    "price_label": "R84,99",
+    "was_label": "R94,99",
+    "where": "Not stated",
+    "until_label": "until Sun 27 Dec"
+   },
+   {
     "item": "Toilet paper",
     "shop": "Clicks",
     "product": "Payless 2-Ply Toilet Paper 18 Rolls",
@@ -381,6 +399,15 @@
     "shop": "Pick n Pay",
     "product": "Angel Soft Toilet Tissue Virgin 1 Ply 24s",
     "price_label": "R160",
+    "was_label": "R239,98",
+    "where": "Not stated",
+    "until_label": "until Sun 27 Dec"
+   },
+   {
+    "item": "Toilet paper",
+    "shop": "Pick n Pay",
+    "product": "PnP no name 2 Ply Toilet Tissue White 18s",
+    "price_label": "R200",
     "was_label": "R239,98",
     "where": "Not stated",
     "until_label": "until Sun 27 Dec"
