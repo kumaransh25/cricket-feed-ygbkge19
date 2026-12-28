@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T21:05:56+02:00",
- "stale_after": "2026-12-28T09:00:00+02:00",
+ "generated_at": "2026-12-28T06:04:45+02:00",
+ "stale_after": "2026-12-28T09:04:45+02:00",
  "home": {
-  "line": "6 things need attention · 3 events today · Bin day tomorrow",
-  "attention": 6,
+  "line": "8 things need attention · 3 events today · Bin day today",
+  "attention": 8,
   "today_events": 3,
   "open_orders": 0,
   "running_low": 2
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "53 days late",
+   "when_label": "54 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "39 days late",
+   "when_label": "40 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "30 days late",
+   "when_label": "31 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for December",
    "when": "2026-12-18",
-   "when_label": "9 days late",
+   "when_label": "10 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -55,24 +55,24 @@
    "group": "overdue",
    "text": "Staff pay run for December",
    "when": "2026-12-24",
-   "when_label": "3 days late",
+   "when_label": "4 days late",
    "who": "shared",
    "feature": "Staff",
    "icon": "users"
   },
   {
    "id": "money-transfer-2026-12",
-   "group": "week",
+   "group": "today",
    "text": "Transfer to Ravisha for December",
    "when": "2026-12-28",
-   "when_label": "Due tomorrow",
+   "when_label": "Due today",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
   },
   {
    "id": "bill-fibre-2027-01",
-   "group": "soon",
+   "group": "week",
    "text": "Fibre for January",
    "when": "2027-01-04",
    "when_label": "Due Mon 4 Jan",
@@ -82,7 +82,7 @@
   },
   {
    "id": "bill-pet-insurance-2027-01",
-   "group": "soon",
+   "group": "week",
    "text": "Pet insurance for January",
    "when": "2027-01-04",
    "when_label": "Due Mon 4 Jan",
@@ -112,8 +112,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-27",
-  "label": "Sunday 27 December",
+  "date": "2026-12-28",
+  "label": "Monday 28 December",
   "events": [
    {
     "title": "Kumarans December Leave",
@@ -135,35 +135,13 @@
    }
   ],
   "notes": [
-   "Bin day tomorrow"
+   "Bin day today",
+   "Kumaran's pay day",
+   "Staff pay day (Luweh)"
   ]
  },
  "coming_up": {
   "days": [
-   {
-    "date": "2026-12-28",
-    "label": "Tomorrow",
-    "items": [
-     {
-      "title": "Kumaran's pay day",
-      "type": "payday",
-      "who": "both",
-      "time": null
-     },
-     {
-      "title": "Staff pay day (Luweh)",
-      "type": "payday",
-      "who": "both",
-      "time": null
-     },
-     {
-      "title": "Bin day",
-      "type": "bin",
-      "who": "both",
-      "time": null
-     }
-    ]
-   },
    {
     "date": "2027-01-01",
     "label": "Fri 1 Jan",
@@ -171,6 +149,18 @@
      {
       "title": "New Year's Day",
       "type": "holiday",
+      "who": "both",
+      "time": null
+     }
+    ]
+   },
+   {
+    "date": "2027-01-04",
+    "label": "Mon 4 Jan",
+    "items": [
+     {
+      "title": "Bin day",
+      "type": "bin",
       "who": "both",
       "time": null
      }
@@ -188,8 +178,8 @@
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "3 days ago",
-    "days": -3,
+    "label": "4 days ago",
+    "days": -4,
     "who": "ravisha"
    }
   ],
@@ -334,29 +324,11 @@
    {
     "item": "Firelighters",
     "shop": "Checkers",
-    "product": "Firelighters",
-    "price_label": "R24,99",
-    "was_label": "R27,77",
-    "where": "Not stated",
-    "until_label": "until Sun 27 Dec"
-   },
-   {
-    "item": "Firelighters",
-    "shop": "Checkers",
     "product": "Bic Pre-Cut Firelighters Cubes",
     "price_label": "R26,99",
     "was_label": "R39,99",
     "where": "Not stated",
     "until_label": "found Sat 26 Dec"
-   },
-   {
-    "item": "Firelighters",
-    "shop": "Checkers",
-    "product": "Housebrand Hyper Value Firelighters",
-    "price_label": "R84,99",
-    "was_label": "R94,99",
-    "where": "Not stated",
-    "until_label": "until Sun 27 Dec"
    },
    {
     "item": "Toilet paper",
@@ -375,65 +347,14 @@
     "was_label": "R180",
     "where": "Not stated",
     "until_label": "until Mon 28 Dec"
-   },
-   {
-    "item": "Toilet paper",
-    "shop": "Checkers",
-    "product": "Housebrand Hyper Value 2-Ply Soft Mini Toilet Paper 30's",
-    "price_label": "R129,99",
-    "was_label": "R149,99",
-    "where": "Not stated",
-    "until_label": "until Sun 27 Dec"
-   },
-   {
-    "item": "Toilet paper",
-    "shop": "Checkers",
-    "product": "Baby Soft Fresh White Toilet Rolls 24",
-    "price_label": "R149,99",
-    "was_label": "R219,99",
-    "where": "Not stated",
-    "until_label": "until Sun 27 Dec"
-   },
-   {
-    "item": "Toilet paper",
-    "shop": "Pick n Pay",
-    "product": "Angel Soft Toilet Tissue Virgin 1 Ply 24s",
-    "price_label": "R160",
-    "was_label": "R239,98",
-    "where": "Not stated",
-    "until_label": "until Sun 27 Dec"
-   },
-   {
-    "item": "Toilet paper",
-    "shop": "Pick n Pay",
-    "product": "PnP no name 2 Ply Toilet Tissue White 18s",
-    "price_label": "R200",
-    "was_label": "R239,98",
-    "where": "Not stated",
-    "until_label": "until Sun 27 Dec"
-   },
-   {
-    "item": "Toilet paper",
-    "shop": "Pick n Pay",
-    "product": "Chimes Toilet Paper 2 Ply Ultra Soft 48s",
-    "price_label": "R290",
-    "was_label": "R329,99",
-    "where": "Not stated",
-    "until_label": "until Sun 27 Dec"
    }
   ]
  },
  "staff": {
   "days": [
    {
-    "date": "2026-12-27",
-    "label": "Today",
-    "working": [],
-    "away": []
-   },
-   {
     "date": "2026-12-28",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [
      {
       "name": "Lydia"
@@ -447,7 +368,7 @@
    },
    {
     "date": "2026-12-29",
-    "label": "Tue 29 Dec",
+    "label": "Tomorrow",
     "working": [],
     "away": []
    },
@@ -497,6 +418,12 @@
    {
     "date": "2027-01-02",
     "label": "Sat 2 Jan",
+    "working": [],
+    "away": []
+   },
+   {
+    "date": "2027-01-03",
+    "label": "Sun 3 Jan",
     "working": [],
     "away": []
    }
