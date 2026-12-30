@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-29T21:04:30+02:00",
- "stale_after": "2026-12-30T09:00:00+02:00",
+ "generated_at": "2026-12-30T06:05:40+02:00",
+ "stale_after": "2026-12-30T09:05:40+02:00",
  "home": {
   "line": "8 things need attention · 3 events today",
   "attention": 8,
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "55 days late",
+   "when_label": "56 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "41 days late",
+   "when_label": "42 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "32 days late",
+   "when_label": "33 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for December",
    "when": "2026-12-18",
-   "when_label": "11 days late",
+   "when_label": "12 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -55,7 +55,7 @@
    "group": "overdue",
    "text": "Staff pay run for December",
    "when": "2026-12-24",
-   "when_label": "5 days late",
+   "when_label": "6 days late",
    "who": "shared",
    "feature": "Staff",
    "icon": "users"
@@ -65,7 +65,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for December",
    "when": "2026-12-28",
-   "when_label": "1 day late",
+   "when_label": "2 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -122,8 +122,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-29",
-  "label": "Tuesday 29 December",
+  "date": "2026-12-30",
+  "label": "Wednesday 30 December",
   "events": [
    {
     "title": "Kumarans December Leave",
@@ -184,8 +184,8 @@
    {
     "title": "Ravisha Durbs Xmas Trip",
     "date": "2026-12-24",
-    "label": "5 days ago",
-    "days": -5,
+    "label": "6 days ago",
+    "days": -6,
     "who": "ravisha"
    }
   ],
@@ -350,14 +350,8 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-29",
-    "label": "Today",
-    "working": [],
-    "away": []
-   },
-   {
     "date": "2026-12-30",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [
      {
       "name": "Lydia"
@@ -375,7 +369,7 @@
    },
    {
     "date": "2026-12-31",
-    "label": "Thu 31 Dec",
+    "label": "Tomorrow",
     "working": [
      {
       "name": "Memory",
@@ -425,6 +419,12 @@
       "note": "standing in for Lydia"
      }
     ],
+    "away": []
+   },
+   {
+    "date": "2027-01-05",
+    "label": "Tue 5 Jan",
+    "working": [],
     "away": []
    }
   ]
