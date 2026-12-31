@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T06:05:36+02:00",
- "stale_after": "2026-12-31T09:05:36+02:00",
+ "generated_at": "2026-12-31T07:04:28+02:00",
+ "stale_after": "2026-12-31T10:04:28+02:00",
  "home": {
   "line": "8 things need attention · 3 events today",
   "attention": 8,
@@ -323,11 +323,29 @@
    {
     "item": "Firelighters",
     "shop": "Checkers",
+    "product": "House brand - firelighters",
+    "price_label": "R24,99",
+    "was_label": "R27,77",
+    "where": "Not stated",
+    "until_label": "until Sun 3 Jan"
+   },
+   {
+    "item": "Firelighters",
+    "shop": "Checkers",
     "product": "Bic Pre-Cut Firelighters Cubes",
     "price_label": "R26,99",
     "was_label": "R39,99",
     "where": "Not stated",
     "until_label": "found Sat 26 Dec"
+   },
+   {
+    "item": "Toilet paper",
+    "shop": "Pick n Pay",
+    "product": "PnP no name 2 Ply White Toilet Tissue 9s",
+    "price_label": "R59,99",
+    "was_label": null,
+    "where": "Not stated",
+    "until_label": "until Tue 26 Jan"
    },
    {
     "item": "Toilet paper",
@@ -337,6 +355,15 @@
     "was_label": "R120",
     "where": "Not stated",
     "until_label": "until Mon 11 Jan"
+   },
+   {
+    "item": "Toilet paper",
+    "shop": "Pick n Pay",
+    "product": "PnP no name 2 Ply Toilet Tissue 18 rolls",
+    "price_label": "R190",
+    "was_label": "R239,98",
+    "where": "Not stated",
+    "until_label": "until Sun 3 Jan"
    }
   ]
  },
