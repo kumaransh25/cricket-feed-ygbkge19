@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T21:05:46+02:00",
- "stale_after": "2027-01-01T09:00:00+02:00",
+ "generated_at": "2027-01-01T06:05:53+02:00",
+ "stale_after": "2027-01-01T09:05:53+02:00",
  "home": {
-  "line": "8 things need attention · 3 events today",
+  "line": "8 things need attention · 2 events today",
   "attention": 8,
-  "today_events": 3,
+  "today_events": 2,
   "open_orders": 0,
   "running_low": 2
  },
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "57 days late",
+   "when_label": "58 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "43 days late",
+   "when_label": "44 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "34 days late",
+   "when_label": "35 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for December",
    "when": "2026-12-18",
-   "when_label": "13 days late",
+   "when_label": "14 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -55,7 +55,7 @@
    "group": "overdue",
    "text": "Staff pay run for December",
    "when": "2026-12-24",
-   "when_label": "7 days late",
+   "when_label": "8 days late",
    "who": "shared",
    "feature": "Staff",
    "icon": "users"
@@ -65,7 +65,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for December",
    "when": "2026-12-28",
-   "when_label": "3 days late",
+   "when_label": "4 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -122,8 +122,8 @@
   }
  ],
  "today": {
-  "date": "2026-12-31",
-  "label": "Thursday 31 December",
+  "date": "2027-01-01",
+  "label": "Friday 1 January",
   "events": [
    {
     "title": "Kumarans December Leave",
@@ -132,34 +132,18 @@
     "until": "Fri 1 Jan"
    },
    {
-    "title": "Ravisha Durbs Xmas Trip",
-    "type": "trip",
-    "who": "ravisha",
-    "until": "Thu 31 Dec"
-   },
-   {
     "title": "Ravishas December Leave Part 2",
     "type": "leave",
     "who": "ravisha",
     "until": "Wed 6 Jan"
    }
   ],
-  "notes": []
+  "notes": [
+   "New Year's Day"
+  ]
  },
  "coming_up": {
   "days": [
-   {
-    "date": "2027-01-01",
-    "label": "Tomorrow",
-    "items": [
-     {
-      "title": "New Year's Day",
-      "type": "holiday",
-      "who": "both",
-      "time": null
-     }
-    ]
-   },
    {
     "date": "2027-01-04",
     "label": "Mon 4 Jan",
@@ -173,15 +157,7 @@
     ]
    }
   ],
-  "countdowns": [
-   {
-    "title": "Ravisha Durbs Xmas Trip",
-    "date": "2026-12-24",
-    "label": "on now, until Thu 31 Dec",
-    "days": 0,
-    "who": "ravisha"
-   }
-  ],
+  "countdowns": [],
   "birthdays": [
    {
     "name": "Kohulan's Birthday",
@@ -193,36 +169,15 @@
   ]
  },
  "month": {
-  "from": "2026-12-01",
-  "to": "2027-01-31",
+  "from": "2027-01-01",
+  "to": "2027-02-28",
   "items": [
-   {
-    "title": "Crystal Springs Trip with Govenders",
-    "type": "trip",
-    "who": "both",
-    "start": "2026-12-14",
-    "end": "2026-12-18"
-   },
    {
     "title": "Kumarans December Leave",
     "type": "leave",
     "who": "kumaran",
     "start": "2026-12-14",
     "end": "2027-01-01"
-   },
-   {
-    "title": "Ravishas December Leave Part 1",
-    "type": "leave",
-    "who": "ravisha",
-    "start": "2026-12-14",
-    "end": "2026-12-18"
-   },
-   {
-    "title": "Ravisha Durbs Xmas Trip",
-    "type": "trip",
-    "who": "ravisha",
-    "start": "2026-12-24",
-    "end": "2026-12-31"
    },
    {
     "title": "Ravishas December Leave Part 2",
@@ -241,61 +196,41 @@
   ],
   "holidays": [
    {
-    "date": "2026-12-16",
-    "name": "Day of Reconciliation"
-   },
-   {
-    "date": "2026-12-25",
-    "name": "Christmas Day"
-   },
-   {
-    "date": "2026-12-26",
-    "name": "Day of Goodwill"
-   },
-   {
     "date": "2027-01-01",
     "name": "New Year's Day"
    }
   ],
   "pay_days": [
    {
-    "date": "2026-12-18",
-    "label": "Staff pay day (Amy)"
-   },
-   {
-    "date": "2026-12-18",
-    "label": "Staff pay day (Amy)"
-   },
-   {
-    "date": "2026-12-24",
+    "date": "2027-01-25",
     "label": "Ravisha's pay day"
    },
    {
-    "date": "2026-12-24",
+    "date": "2027-01-25",
     "label": "Staff pay day (Lydia, Memory, Nozwelo)"
    },
    {
-    "date": "2026-12-28",
+    "date": "2027-01-28",
     "label": "Kumaran's pay day"
    },
    {
-    "date": "2026-12-28",
+    "date": "2027-01-28",
     "label": "Staff pay day (Luweh)"
    },
    {
-    "date": "2027-01-25",
+    "date": "2027-02-25",
     "label": "Ravisha's pay day"
    },
    {
-    "date": "2027-01-25",
+    "date": "2027-02-25",
     "label": "Staff pay day (Lydia, Memory, Nozwelo)"
    },
    {
-    "date": "2027-01-28",
+    "date": "2027-02-26",
     "label": "Kumaran's pay day"
    },
    {
-    "date": "2027-01-28",
+    "date": "2027-02-26",
     "label": "Staff pay day (Luweh)"
    }
   ],
@@ -370,19 +305,8 @@
  "staff": {
   "days": [
    {
-    "date": "2026-12-31",
-    "label": "Today",
-    "working": [
-     {
-      "name": "Memory",
-      "note": "moved from Wed 30 Dec"
-     }
-    ],
-    "away": []
-   },
-   {
     "date": "2027-01-01",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [
      {
       "name": "Lydia"
@@ -396,7 +320,7 @@
    },
    {
     "date": "2027-01-02",
-    "label": "Sat 2 Jan",
+    "label": "Tomorrow",
     "working": [],
     "away": []
    },
@@ -444,6 +368,12 @@
       "note": "standing in for Lydia"
      }
     ],
+    "away": []
+   },
+   {
+    "date": "2027-01-07",
+    "label": "Thu 7 Jan",
+    "working": [],
     "away": []
    }
   ]
