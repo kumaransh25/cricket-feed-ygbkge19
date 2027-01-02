@@ -1,11 +1,11 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T21:04:55+02:00",
- "stale_after": "2027-01-02T09:00:00+02:00",
+ "generated_at": "2027-01-02T06:04:31+02:00",
+ "stale_after": "2027-01-02T09:04:31+02:00",
  "home": {
-  "line": "8 things need attention · 2 events today",
+  "line": "8 things need attention · 1 event today",
   "attention": 8,
-  "today_events": 2,
+  "today_events": 1,
   "open_orders": 0,
   "running_low": 2
  },
@@ -15,7 +15,7 @@
    "group": "overdue",
    "text": "Garden Supplies & Materials over budget for November",
    "when": "2026-11-04",
-   "when_label": "58 days late",
+   "when_label": "59 days late",
    "who": "shared",
    "feature": "Money",
    "icon": "wallet"
@@ -25,7 +25,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for November",
    "when": "2026-11-18",
-   "when_label": "44 days late",
+   "when_label": "45 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -35,7 +35,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for November",
    "when": "2026-11-27",
-   "when_label": "35 days late",
+   "when_label": "36 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -45,7 +45,7 @@
    "group": "overdue",
    "text": "Overdue: Municipal account for December",
    "when": "2026-12-18",
-   "when_label": "14 days late",
+   "when_label": "15 days late",
    "who": "ravisha",
    "feature": "Bills",
    "icon": "receipt"
@@ -55,7 +55,7 @@
    "group": "overdue",
    "text": "Staff pay run for December",
    "when": "2026-12-24",
-   "when_label": "8 days late",
+   "when_label": "9 days late",
    "who": "shared",
    "feature": "Staff",
    "icon": "users"
@@ -65,7 +65,7 @@
    "group": "overdue",
    "text": "Transfer to Ravisha for December",
    "when": "2026-12-28",
-   "when_label": "4 days late",
+   "when_label": "5 days late",
    "who": "kumaran",
    "feature": "Money",
    "icon": "wallet"
@@ -122,15 +122,9 @@
   }
  ],
  "today": {
-  "date": "2027-01-01",
-  "label": "Friday 1 January",
+  "date": "2027-01-02",
+  "label": "Saturday 2 January",
   "events": [
-   {
-    "title": "Kumarans December Leave",
-    "type": "leave",
-    "who": "kumaran",
-    "until": "Fri 1 Jan"
-   },
    {
     "title": "Ravishas December Leave Part 2",
     "type": "leave",
@@ -138,9 +132,7 @@
     "until": "Wed 6 Jan"
    }
   ],
-  "notes": [
-   "New Year's Day"
-  ]
+  "notes": []
  },
  "coming_up": {
   "days": [
@@ -305,28 +297,14 @@
  "staff": {
   "days": [
    {
-    "date": "2027-01-01",
-    "label": "Today",
-    "working": [
-     {
-      "name": "Lydia"
-     },
-     {
-      "name": "Memory",
-      "note": "standing in for Lydia"
-     }
-    ],
-    "away": []
-   },
-   {
     "date": "2027-01-02",
-    "label": "Tomorrow",
+    "label": "Today",
     "working": [],
     "away": []
    },
    {
     "date": "2027-01-03",
-    "label": "Sun 3 Jan",
+    "label": "Tomorrow",
     "working": [],
     "away": []
    },
@@ -374,6 +352,20 @@
     "date": "2027-01-07",
     "label": "Thu 7 Jan",
     "working": [],
+    "away": []
+   },
+   {
+    "date": "2027-01-08",
+    "label": "Fri 8 Jan",
+    "working": [
+     {
+      "name": "Lydia"
+     },
+     {
+      "name": "Memory",
+      "note": "standing in for Lydia"
+     }
+    ],
     "away": []
    }
   ]
